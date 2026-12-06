@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Palette Lab — Color Palette Generator</title>
+  <meta name="description" content="Generate harmonious color palettes, lock your favourites and copy hex codes or CSS variables in one click.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <div>
+        <p class="eyebrow">Palette Lab</p>
+        <h1>Find your next color scheme.</h1>
+        <p class="sub">Harmonious palettes in one click. Click a swatch to copy its hex, tap the lock to keep it.</p>
+      </div>
+      <div class="actions">
+        <button type="button" id="generate" class="btn primary">New palette <span>↻</span></button>
+        <button type="button" id="copy-css" class="btn ghost">Copy CSS</button>
+      </div>
+    </header>
+
+    <section class="palette" id="palette" aria-label="Generated color palette"></section>
+
+    <footer>
+      <span>Press <kbd>Space</kbd> for a fresh palette</span>
+      <span class="scheme" id="scheme">—</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
